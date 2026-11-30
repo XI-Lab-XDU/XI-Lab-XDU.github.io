@@ -108,7 +108,7 @@ export const site = {
    */
   stats: [
     {
-      value: 153,
+      value: 162,
       suffix: '',
       labelZh: 'Google Scholar 收录',
       labelEn: 'On Google Scholar',

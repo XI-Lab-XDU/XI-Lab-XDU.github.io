@@ -71,6 +71,24 @@ export const publications: Publication[] = [
   // selected = 代表性论文，由实验室提供的 Selected Publications 清单确定（2026-09 更新），
   // 不是脚本按被引次数猜的；引用格式已按规范校对过
   {
+    authors: 'Xi Yang (杨 曦), Hanyu Xing, Fei Gao*, Maoying Qiao, Nannan Wang',
+    title: 'Progressive style transfer for exemplar-based open-world sketch colorization',
+    venue: 'IEEE Transactions on Image Processing (IEEE TIP), vol. 35, pp. 11884-11897',
+    year: 2026,
+    links: [
+      { kind: 'code', url: 'https://github.com/Vincotto/ProST' },
+    ],
+  },
+   {
+    authors: 'Xi Yang (杨 曦), Hui Zhang, Jiachen Sun*',
+    title: 'Internal-external collaborative decoupling for fine-grained incremental remote sensing object detection',
+    venue: 'ACM International Conference on Multimedia (ACM MM), pp. 13301-13310',
+    year: 2026,
+    links: [
+      { kind: 'code', url: 'https://github.com/zhangdoeg/IECD' },
+    ],
+  },
+  {
     authors: 'Pengyu Chen, Xi Yang, Nannan Wang',
     title: 'SGP2: coarse-to-fine controllable multimodal remote sensing image generation',
     venue: 'European Conference on Computer Vision (ECCV)',
