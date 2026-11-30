@@ -24,3 +24,5 @@ desktop.ini
 # 图片处理的中间文件（fetch-candidates.mjs / fetch-paper-figs.mjs 会重新拉取）
 _candidates/
 _paper-figs/
+
+/README.md
